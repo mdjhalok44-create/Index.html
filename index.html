@@ -1,0 +1,3439 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>আস্থা কালেকশন — আধুনিক ফ্যাশন ও লাইফস্টাইল শপ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #f59e0b;
+      --whatsapp: #25d366;
+      --danger: #dc2626;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      font-weight: 500;
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
+      color: #fff;
+      padding: 54px 0 62px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fef3c7;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      max-width: 580px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, opacity 0.2s;
+      font-family: inherit;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #1e293b;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+
+    section {
+      padding: 50px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-title h2 {
+      font-size: 1.65rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      padding: 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .feature-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-img {
+      height: 200px;
+      background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .product-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-body h3 {
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .product-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .price-row {
+      margin-bottom: 14px;
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .old-price {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-left: 6px;
+      font-weight: 400;
+    }
+
+    .btn-order {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 11px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .reviews-section {
+      background: #f1f5f9;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .stars {
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .review-card p {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .reviewer {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .contact-item span {
+      font-size: 1.4rem;
+    }
+
+    .contact-item h4 {
+      font-size: 1rem;
+      margin-bottom: 2px;
+    }
+
+    .contact-item p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 26px 18px 84px;
+      font-size: 0.9rem;
+    }
+
+    .admin-trigger-wrap {
+      margin-top: 12px;
+    }
+
+    .admin-trigger-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 18px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+      z-index: 200;
+    }
+
+    /* মডাল ও ড্যাশবোর্ড স্টাইল */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      z-index: 500;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      color: var(--text);
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .close-btn {
+      background: #f1f5f9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .admin-edit-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      background: #f8fafc;
+    }
+
+    .admin-edit-top {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .admin-thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      background: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+
+    .admin-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .edit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .alert-msg {
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .alert-error {
+      background: #fee2e2;
+      color: #991b1b;
+      display: block;
+    }
+
+    .alert-success {
+      background: #dcfce7;
+      color: #166534;
+      display: block;
+    }
+
+    .toolbar-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .hero h1 { font-size: 2.6rem; }
+      .hero-buttons {
+        flex-direction: row;
+        max-width: none;
+        justify-content: center;
+      }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .edit-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+      .features-grid { grid-template-columns: repeat(3, 1fr); }
+      .products-grid { grid-template-columns: repeat(4, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+      .contact-box { grid-template-columns: repeat(3, 1fr); }
+      footer { padding-bottom: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="logo">আস্থা<span> কালেকশন</span></a>
+      <nav class="nav-links">
+        <a href="#products">প্রোডাক্ট</a>
+        <a href="#features">কেন আমরা</a>
+        <a href="#reviews">রিভিউ</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+      <a id="headerCallLink" href="tel:+8801700000000" class="nav-cta">কল করুন</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="badge">✨ নতুন কালেকশন চলছে — সারা দেশে হোম ডেলিভারি</div>
+      <h1>সেরা মানের পোশাক ও লাইফস্টাইল পণ্য এখন হাতের নাগালে</h1>
+      <p>
+        মিরপুরের বিশ্বস্ত স্থানীয় শপ। অরিজিনাল ফেব্রিক, সাশ্রয়ী দাম এবং ঝামেলাহীন ক্যাশ অন ডেলিভারি সুবিধা।
+      </p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-accent">প্রোডাক্ট দেখুন</a>
+        <a id="heroWaLink" href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20আমি%20আপনাদের%20প্রোডাক্ট%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp-এ মেসেজ দিন</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>কেন আস্থা কালেকশন থেকে কিনবেন?</h2>
+        <p>ক্রেতাদের সন্তুষ্টিই আমাদের প্রধান লক্ষ্য</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🧵</div>
+          <h3>১০০% কোয়ালিটি গ্যারান্টি</h3>
+          <p>প্রতিটি পোশাক যাচাই করে সংগ্রহ করা হয়, রঙ ও কাপড়ের মান নিয়ে নিশ্চিন্ত থাকুন।</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>দ্রুত হোম ডেলিভারি</h3>
+          <p>ঢাকার ভেতরে ২৪ ঘণ্টার মধ্যে এবং ঢাকার বাইরে ২–৩ দিনের মধ্যে ডেলিভারি।</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💵</div>
+          <h3>ক্যাশ অন ডেলিভারি</h3>
+          <p>পণ্য হাতে পেয়ে দেখে তারপর টাকা পরিশোধ করার সম্পূর্ণ সুবিধা।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>আমাদের জনপ্রিয় প্রোডাক্ট</h2>
+        <p>পছন্দের প্রোডাক্টে ক্লিক করে সরাসরি WhatsApp-এ অর্ডার করুন</p>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>ক্রেতাদের মতামত</h2>
+        <p>যারা নিয়মিত আমাদের কাছ থেকে কেনাকাটা করেন</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"পাঞ্জাবির কাপড়টা ছবির মতোই সুন্দর ছিল। অর্ডার করার পরের দিনই হাতে পেয়েছি।"</p>
+          <div class="reviewer">— রাকিবুল ইসলাম, মিরপুর-১০</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"দাম তুলনামূলক অনেক কম, কিন্তু কোয়ালিটি দারুণ। দোকানে গিয়েও নিয়েছি, অনলাইনেও নিয়েছি।"</p>
+          <div class="reviewer">— ফারজানা আক্তার, উত্তরা</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"কাস্টমার সার্ভিস খুব ভালো। সাইজ বদলে নিতে চেয়েছিলাম, খুব সহজেই করে দিয়েছে।"</p>
+          <div class="reviewer">— তানভীর আহমেদ, ধানমন্ডি</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>দোকানের ঠিকানা ও যোগাযোগ</h2>
+        <p>সরাসরি শোরুমে আসতে পারেন অথবা ফোনে অর্ডার করুন</p>
+      </div>
+      <div class="contact-box">
+        <div class="contact-item">
+          <span>📍</span>
+          <div>
+            <h4>ঠিকানা</h4>
+            <p id="shopAddressText">দোকান নং ১২, দ্বিতীয় তলা, শপিং কমপ্লেক্স, মিরপুর-১০, ঢাকা।</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>📞</span>
+          <div>
+            <h4>ফোন ও WhatsApp</h4>
+            <p id="shopPhoneText">০১৭০০-০০০০০০ (সকাল ১০টা – রাত ৯টা)</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>🕒</span>
+          <div>
+            <h4>খোলা থাকার সময়</h4>
+            <p>শনি থেকে বৃহস্পতি (শুক্রবার সাপ্তাহিক বন্ধ)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© ২০২৬ আস্থা কালেকশন। সর্বস্বত্ব সংরক্ষিত।</p>
+    <div class="admin-trigger-wrap">
+      <button type="button" class="admin-trigger-btn" onclick="openAdminModal()">🔐 অ্যাডমিন ড্যাশবোর্ড</button>
+    </div>
+  </footer>
+
+  <a id="floatingWaLink" class="floating-wa" href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20অর্ডার%20করতে%20চাই।" target="_blank" rel="noopener">
+    💬 WhatsApp
+  </a>
+
+  <!-- অ্যাডমিন লগইন ও ড্যাশবোর্ড মডাল -->
+  <div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="adminModalTitle">অ্যাডমিন ড্যাশবোর্ড</h3>
+        <button type="button" class="close-btn" onclick="closeAdminModal()" aria-label="বন্ধ করুন">✕</button>
+      </div>
+
+      <div id="adminAlert" class="alert-msg"></div>
+
+      <!-- লগইন ভিউ -->
+      <div id="loginView">
+        <p style="margin-bottom: 12px; color: var(--muted); font-size: 0.92rem;">
+          ছবি ও প্রোডাক্টের তথ্য পরিবর্তন করতে অ্যাডমিন পাসওয়ার্ড দিন (ডিফল্ট: <strong>Astha@2026</strong>)।
+        </p>
+        <form onsubmit="handleAdminLogin(event)">
+          <div class="form-group">
+            <label for="adminPassInput">অ্যাডমিন পাসওয়ার্ড</label>
+            <input type="password" id="adminPassInput" required autocomplete="off" placeholder="পাসওয়ার্ড লিখুন" />
+          </div>
+          <button type="submit" class="btn btn-primary">লগইন করুন</button>
+        </form>
+      </div>
+
+      <!-- ড্যাশবোর্ড ভিউ -->
+      <div id="dashboardView" style="display: none;">
+        <div class="form-group">
+          <label for="editWhatsappInput">শপের WhatsApp নম্বর (880 সহ, স্পেস ছাড়া)</label>
+          <input type="text" id="editWhatsappInput" placeholder="8801700000000" />
+        </div>
+
+        <div id="productEditorsContainer"></div>
+
+        <div class="toolbar-row">
+          <button type="button" class="btn btn-primary" onclick="saveDashboardChanges()">সব পরিবর্তন সেভ করুন</button>
+          <button type="button" class="btn btn-secondary" onclick="resetDefaultData()">ডিফল্টে ফিরিয়ে আনুন</button>
+          <button type="button" class="btn btn-danger" onclick="logoutAdmin()">লগআউট</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY_DATA = "astha_collection_store_v1";
+    const STORAGE_KEY_LOCK = "astha_admin_lock_v1";
+    const ADMIN_PASSCODE = "Astha@2026";
+    const MAX_ATTEMPTS = 5;
+    const LOCK_DURATION_MS = 30 * 1000;
+
+    const DEFAULT_STORE = {
+      whatsappNumber: "8801700000000",
+      products: [
+        {
+          id: "p1",
+          tag: "বেস্টসেলার",
+          emoji: "👕",
+          imageUrl: "",
+          title: "প্রিমিয়াম কটন পাঞ্জাবি",
+          desc: "নরম সুতি কাপড়, আরামদায়ক ফিটিং। সাইজ: M, L, XL।",
+          priceText: "৳১,২৫০",
+          oldPriceText: "৳১,৫০০",
+          orderPrice: "১,২৫০ টাকা"
+        },
+        {
+          id: "p2",
+          tag: "নতুন",
+          emoji: "👗",
+          imageUrl: "",
+          title: "বুটিক থ্রি-পিস কালেকশন",
+          desc: "আকর্ষণীয় প্রিন্ট ও ম্যাচিং ওড়নাসহ আনস্টিচড কটন থ্রি-পিস।",
+          priceText: "৳১,৬৫০",
+          oldPriceText: "৳১,৯০০",
+          orderPrice: "১,৬৫০ টাকা"
+        },
+        {
+          id: "p3",
+          tag: "অফার",
+          emoji: "👜",
+          imageUrl: "",
+          title: "লেদার ফিনিশ লেডিস ব্যাগ",
+          desc: "দৈনন্দিন ব্যবহার ও অফিসের জন্য মজবুত এবং স্টাইলিশ ব্যাগ।",
+          priceText: "৳৮৯০",
+          oldPriceText: "৳১,১০০",
+          orderPrice: "৮৯০ টাকা"
+        },
+        {
+          id: "p4",
+          tag: "",
+          emoji: "⌚",
+          imageUrl: "",
+          title: "ক্লাসিক রিস্ট ওয়াচ",
+          desc: "ওয়াটার রেজিস্ট্যান্ট ও আকর্ষণীয় গিফট বক্সসহ প্রিমিয়াম ঘড়ি।",
+          priceText: "৳৭৫০",
+          oldPriceText: "৳৯৫০",
+          orderPrice: "৭৫০ টাকা"
+        }
+      ]
+    };
+
+    let isAdminLoggedIn = false;
+
+    function escapeHTML(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function isSafeImageUrl(url) {
+      if (!url) return false;
+      const trimmed = url.trim();
+      return (
+        trimmed.startsWith("https://") ||
+        trimmed.startsWith("http://") ||
+        trimmed.startsWith("data:image/")
+      );
+    }
+
+    function sanitizePhone(phone) {
+      const digits = String(phone || "").replace(/\D/g, "");
+      return digits.length >= 10 ? digits : DEFAULT_STORE.whatsappNumber;
+    }
+
+    function loadStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_DATA);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STORE));
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed.products) || !parsed.products.length) {
+          return JSON.parse(JSON.stringify(DEFAULT_STORE));
+        }
+        parsed.whatsappNumber = sanitizePhone(parsed.whatsappNumber);
+        return parsed;
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STORE));
+      }
+    }
+
+    function saveStore(data) {
+      localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(data));
+    }
+
+    let currentStore = loadStore();
+
+    function renderStorefront() {
+      const wa = currentStore.whatsappNumber;
+      const headerCall = document.getElementById("headerCallLink");
+      const heroWa = document.getElementById("heroWaLink");
+      const floatingWa = document.getElementById("floatingWaLink");
+
+      if (headerCall) headerCall.href = `tel:+${wa}`;
+      if (heroWa) {
+        heroWa.href = `https://wa.me/${wa}?text=${encodeURIComponent("আসসালামু আলাইকুম, আমি আপনাদের প্রোডাক্ট সম্পর্কে জানতে চাই।")}`;
+      }
+      if (floatingWa) {
+        floatingWa.href = `https://wa.me/${wa}?text=${encodeURIComponent("আসসালামু আলাইকুম, অর্ডার করতে চাই।")}`;
+      }
+
+      const grid = document.getElementById("productsGrid");
+      if (!grid) return;
+
+      grid.innerHTML = currentStore.products
+        .map((item, idx) => {
+          const safeTag = item.tag ? `<span class="product-tag">${escapeHTML(item.tag)}</span>` : "";
+          const mediaHtml = isSafeImageUrl(item.imageUrl)
+            ? `<img src="${escapeHTML(item.imageUrl)}" alt="${escapeHTML(item.title)}" />`
+            : `<span>${escapeHTML(item.emoji || "🛍️")}</span>`;
+          const oldPriceHtml = item.oldPriceText
+            ? `<span class="old-price">${escapeHTML(item.oldPriceText)}</span>`
+            : "";
+
+          return `
+            <div class="product-card">
+              <div class="product-img">
+                ${safeTag}
+                ${mediaHtml}
+              </div>
+              <div class="product-body">
+                <h3>${escapeHTML(item.title)}</h3>
+                <p class="product-desc">${escapeHTML(item.desc)}</p>
+                <div class="price-row">
+                  <div><span class="price">${escapeHTML(item.priceText)}</span>${oldPriceHtml}</div>
+                </div>
+                <button type="button" class="btn-order" data-idx="${idx}">
+                  WhatsApp-এ অর্ডার করুন
+                </button>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      grid.querySelectorAll(".btn-order").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-idx"));
+          const prod = currentStore.products[idx];
+          if (!prod) return;
+          const msg = `আসসালামু আলাইকুম, আমি "${prod.title}" (${prod.priceText}) অর্ডার করতে চাই। বিস্তারিত জানাবেন কি?`;
+          const url = `https://wa.me/${currentStore.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+          window.open(url, "_blank", "noopener");
+        });
+      });
+    }
+
+    function showAlert(msg, type) {
+      const box = document.getElementById("adminAlert");
+      if (!box) return;
+      box.textContent = msg;
+      box.className = `alert-msg alert-${type}`;
+    }
+
+    function clearAlert() {
+      const box = document.getElementById("adminAlert");
+      if (!box) return;
+      box.textContent = "";
+      box.className = "alert-msg";
+    }
+
+    function getLockState() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY_LOCK) || '{"fails":0,"lockedUntil":0}');
+      } catch (e) {
+        return { fails: 0, lockedUntil: 0 };
+      }
+    }
+
+    function saveLockState(state) {
+      localStorage.setItem(STORAGE_KEY_LOCK, JSON.stringify(state));
+    }
+
+    function openAdminModal() {
+      clearAlert();
+      document.getElementById("adminModal").classList.add("open");
+      syncAdminView();
+    }
+
+    function closeAdminModal() {
+      document.getElementById("adminModal").classList.remove("open");
+    }
+
+    function syncAdminView() {
+      const loginView = document.getElementById("loginView");
+      const dashView = document.getElementById("dashboardView");
+
+      if (isAdminLoggedIn) {
+        loginView.style.display = "none";
+        dashView.style.display = "block";
+        renderDashboardEditors();
+      } else {
+        loginView.style.display = "block";
+        dashView.style.display = "none";
+      }
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      clearAlert();
+      const lock = getLockState();
+      const now = Date.now();
+
+      if (lock.lockedUntil && now < lock.lockedUntil) {
+        const secs = Math.ceil((lock.lockedUntil - now) / 1000);
+        showAlert(`অনেকবার ভুল পাসওয়ার্ড দেওয়া হয়েছে। ${secs} সেকেন্ড পর আবার চেষ্টা করুন।`, "error");
+        return;
+      }
+
+      const inputEl = document.getElementById("adminPassInput");
+      const entered = (inputEl.value || "").trim();
+
+      if (entered === ADMIN_PASSCODE) {
+        saveLockState({ fails: 0, lockedUntil: 0 });
+        inputEl.value = "";
+        isAdminLoggedIn = true;
+        showAlert("সফলভাবে অ্যাডমিন প্যানেলে লগইন হয়েছে।", "success");
+        syncAdminView();
+      } else {
+        const fails = (lock.fails || 0) + 1;
+        if (fails >= MAX_ATTEMPTS) {
+          saveLockState({ fails: 0, lockedUntil: now + LOCK_DURATION_MS });
+          showAlert("৫ বার ভুল পাসওয়ার্ড দিয়েছেন। ৩০ সেকেন্ড লক করা হলো।", "error");
+        } else {
+          saveLockState({ fails, lockedUntil: 0 });
+          showAlert(`ভুল পাসওয়ার্ড! বাকি চেষ্টা: ${MAX_ATTEMPTS - fails} বার।`, "error");
+        }
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      clearAlert();
+      syncAdminView();
+    }
+
+    function renderDashboardEditors() {
+      document.getElementById("editWhatsappInput").value = currentStore.whatsappNumber;
+      const container = document.getElementById("productEditorsContainer");
+
+      container.innerHTML = currentStore.products
+        .map((p, i) => {
+          const thumbContent = isSafeImageUrl(p.imageUrl)
+            ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" />`
+            : `<span>${escapeHTML(p.emoji || "🛍️")}</span>`;
+
+          return `
+            <div class="admin-edit-card" data-index="${i}">
+              <div class="admin-edit-top">
+                <div class="admin-thumb" id="thumbPreview_${i}">${thumbContent}</div>
+                <div>
+                  <strong>প্রোডাক্ট #${i + 1}</strong>
+                  <div style="font-size: 0.85rem; color: var(--muted);">ছবির লিংক দিন অথবা ফাইল থেকে ছবি আপলোড করুন</div>
+                </div>
+              </div>
+
+              <div class="edit-grid">
+                <div class="form-group">
+                  <label>প্রোডাক্টের নাম</label>
+                  <input type="text" class="ed-title" value="${escapeHTML(p.title)}" />
+                </div>
+                <div class="form-group">
+                  <label>মূল্য (যেমন: ৳১,২৫০)</label>
+                  <input type="text" class="ed-price" value="${escapeHTML(p.priceText)}" />
+                </div>
+                <div class="form-group">
+                  <label>ছবির লিংক (https://...)</label>
+                  <input type="text" class="ed-img-url" value="${escapeHTML(p.imageUrl)}" placeholder="https://example.com/photo.jpg" />
+                </div>
+                <div class="form-group">
+                  <label>ফাইল থেকে ছবি নির্বাচন করুন</label>
+                  <input type="file" accept="image/*" class="ed-img-file" data-index="${i}" />
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 0;">
+                <label>সংক্ষিপ্ত বিবরণ</label>
+                <input type="text" class="ed-desc" value="${escapeHTML(p.desc)}" />
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      container.querySelectorAll(".ed-img-file").forEach((fileInput) => {
+        fileInput.addEventListener("change", (ev) => {
+          const idx = Number(fileInput.getAttribute("data-index"));
+          const file = ev.target.files && ev.target.files[0];
+          if (!file) return;
+
+          if (!file.type.startsWith("image/")) {
+            showAlert("শুধুমাত্র ছবি ফাইল নির্বাচন করুন।", "error");
+            return;
+          }
+          if (file.size > 1.5 * 1024 * 1024) {
+            showAlert("ছবির সাইজ ১.৫ MB-এর কম রাখুন যাতে ব্রাউজারে সহজে সেভ হয়।", "error");
+            return;
+          }
+
+          const reader = new FileReader();
+          reader.onload = () => {
+            const card = container.querySelector(`.admin-edit-card[data-index="${idx}"]`);
+            if (!card) return;
+            const urlInput = card.querySelector(".ed-img-url");
+            urlInput.value = reader.result;
+            const thumb = document.getElementById(`thumbPreview_${idx}`);
+            if (thumb) thumb.innerHTML = `<img src="${reader.result}" alt="Preview" />`;
+            clearAlert();
+          };
+          reader.readAsDataURL(file);
+        });
+      });
+    }
+
+    function saveDashboardChanges() {
+      const waInput = document.getElementById("editWhatsappInput").value;
+      currentStore.whatsappNumber = sanitizePhone(waInput);
+
+      const cards = document.querySelectorAll("#productEditorsContainer .admin-edit-card");
+      cards.forEach((card, idx) => {
+        if (!currentStore.products[idx]) return;
+        const titleVal = card.querySelector(".ed-title").value.trim();
+        const priceVal = card.querySelector(".ed-price").value.trim();
+        const imgVal = card.querySelector(".ed-img-url").value.trim();
+        const descVal = card.querySelector(".ed-desc").value.trim();
+
+        if (titleVal) currentStore.products[idx].title = titleVal;
+        if (priceVal) currentStore.products[idx].priceText = priceVal;
+        if (descVal) currentStore.products[idx].desc = descVal;
+
+        if (!imgVal) {
+          currentStore.products[idx].imageUrl = "";
+        } else if (isSafeImageUrl(imgVal)) {
+          currentStore.products[idx].imageUrl = imgVal;
+        } else {
+          showAlert(`প্রোডাক্ট #${idx + 1}-এর ছবির লিংক সঠিক নয় (https:// বা আপলোড করা ছবি ব্যবহার করুন)।`, "error");
+        }
+      });
+
+      saveStore(currentStore);
+      renderStorefront();
+      showAlert("পরিবর্তনগুলো সেভ হয়েছে এবং ওয়েবসাইটে আপডেট করা হয়েছে!", "success");
+    }
+
+    function resetDefaultData() {
+      currentStore = JSON.parse(JSON.stringify(DEFAULT_STORE));
+      saveStore(currentStore);
+      renderStorefront();
+      renderDashboardEditors();
+      showAlert("ডিফল্ট প্রোডাক্ট ও ছবি ফিরিয়ে আনা হয়েছে।", "success");
+    }
+
+    renderStorefront();
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>আস্থা কালেকশন — আধুনিক ফ্যাশন ও লাইফস্টাইল শপ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #f59e0b;
+      --whatsapp: #25d366;
+      --danger: #dc2626;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      font-weight: 500;
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
+      color: #fff;
+      padding: 54px 0 62px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fef3c7;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      max-width: 580px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, opacity 0.2s;
+      font-family: inherit;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #1e293b;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+
+    section {
+      padding: 50px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-title h2 {
+      font-size: 1.65rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      padding: 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .feature-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-img {
+      height: 200px;
+      background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .product-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-body h3 {
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .product-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .price-row {
+      margin-bottom: 14px;
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .old-price {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-left: 6px;
+      font-weight: 400;
+    }
+
+    .btn-order {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 11px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .reviews-section {
+      background: #f1f5f9;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .stars {
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .review-card p {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .reviewer {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .contact-item span {
+      font-size: 1.4rem;
+    }
+
+    .contact-item h4 {
+      font-size: 1rem;
+      margin-bottom: 2px;
+    }
+
+    .contact-item p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 26px 18px 84px;
+      font-size: 0.9rem;
+    }
+
+    .admin-trigger-wrap {
+      margin-top: 12px;
+    }
+
+    .admin-trigger-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 18px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+      z-index: 200;
+    }
+
+    /* মডাল ও ড্যাশবোর্ড স্টাইল */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      z-index: 500;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      color: var(--text);
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .close-btn {
+      background: #f1f5f9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .admin-edit-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      background: #f8fafc;
+    }
+
+    .admin-edit-top {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .admin-thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      background: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+
+    .admin-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .edit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .alert-msg {
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .alert-error {
+      background: #fee2e2;
+      color: #991b1b;
+      display: block;
+    }
+
+    .alert-success {
+      background: #dcfce7;
+      color: #166534;
+      display: block;
+    }
+
+    .toolbar-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .hero h1 { font-size: 2.6rem; }
+      .hero-buttons {
+        flex-direction: row;
+        max-width: none;
+        justify-content: center;
+      }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .edit-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+      .features-grid { grid-template-columns: repeat(3, 1fr); }
+      .products-grid { grid-template-columns: repeat(4, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+      .contact-box { grid-template-columns: repeat(3, 1fr); }
+      footer { padding-bottom: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="logo">আস্থা<span> কালেকশন</span></a>
+      <nav class="nav-links">
+        <a href="#products">প্রোডাক্ট</a>
+        <a href="#features">কেন আমরা</a>
+        <a href="#reviews">রিভিউ</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+      <a id="headerCallLink" href="tel:+8801700000000" class="nav-cta">কল করুন</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="badge">✨ নতুন কালেকশন চলছে — সারা দেশে হোম ডেলিভারি</div>
+      <h1>সেরা মানের পোশাক ও লাইফস্টাইল পণ্য এখন হাতের নাগালে</h1>
+      <p>
+        মিরপুরের বিশ্বস্ত স্থানীয় শপ। অরিজিনাল ফেব্রিক, সাশ্রয়ী দাম এবং ঝামেলাহীন ক্যাশ অন ডেলিভারি সুবিধা।
+      </p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-accent">প্রোডাক্ট দেখুন</a>
+        <a id="heroWaLink" href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20আমি%20আপনাদের%20প্রোডাক্ট%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp-এ মেসেজ দিন</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>কেন আস্থা কালেকশন থেকে কিনবেন?</h2>
+        <p>ক্রেতাদের সন্তুষ্টিই আমাদের প্রধান লক্ষ্য</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🧵</div>
+          <h3>১০০% কোয়ালিটি গ্যারান্টি</h3>
+          <p>প্রতিটি পোশাক যাচাই করে সংগ্রহ করা হয়, রঙ ও কাপড়ের মান নিয়ে নিশ্চিন্ত থাকুন।</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>দ্রুত হোম ডেলিভারি</h3>
+          <p>ঢাকার ভেতরে ২৪ ঘণ্টার মধ্যে এবং ঢাকার বাইরে ২–৩ দিনের মধ্যে ডেলিভারি।</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💵</div>
+          <h3>ক্যাশ অন ডেলিভারি</h3>
+          <p>পণ্য হাতে পেয়ে দেখে তারপর টাকা পরিশোধ করার সম্পূর্ণ সুবিধা।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>আমাদের জনপ্রিয় প্রোডাক্ট</h2>
+        <p>পছন্দের প্রোডাক্টে ক্লিক করে সরাসরি WhatsApp-এ অর্ডার করুন</p>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>ক্রেতাদের মতামত</h2>
+        <p>যারা নিয়মিত আমাদের কাছ থেকে কেনাকাটা করেন</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"পাঞ্জাবির কাপড়টা ছবির মতোই সুন্দর ছিল। অর্ডার করার পরের দিনই হাতে পেয়েছি।"</p>
+          <div class="reviewer">— রাকিবুল ইসলাম, মিরপুর-১০</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"দাম তুলনামূলক অনেক কম, কিন্তু কোয়ালিটি দারুণ। দোকানে গিয়েও নিয়েছি, অনলাইনেও নিয়েছি।"</p>
+          <div class="reviewer">— ফারজানা আক্তার, উত্তরা</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"কাস্টমার সার্ভিস খুব ভালো। সাইজ বদলে নিতে চেয়েছিলাম, খুব সহজেই করে দিয়েছে।"</p>
+          <div class="reviewer">— তানভীর আহমেদ, ধানমন্ডি</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>দোকানের ঠিকানা ও যোগাযোগ</h2>
+        <p>সরাসরি শোরুমে আসতে পারেন অথবা ফোনে অর্ডার করুন</p>
+      </div>
+      <div class="contact-box">
+        <div class="contact-item">
+          <span>📍</span>
+          <div>
+            <h4>ঠিকানা</h4>
+            <p id="shopAddressText">দোকান নং ১২, দ্বিতীয় তলা, শপিং কমপ্লেক্স, মিরপুর-১০, ঢাকা।</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>📞</span>
+          <div>
+            <h4>ফোন ও WhatsApp</h4>
+            <p id="shopPhoneText">০১৭০০-০০০০০০ (সকাল ১০টা – রাত ৯টা)</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>🕒</span>
+          <div>
+            <h4>খোলা থাকার সময়</h4>
+            <p>শনি থেকে বৃহস্পতি (শুক্রবার সাপ্তাহিক বন্ধ)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© ২০২৬ আস্থা কালেকশন। সর্বস্বত্ব সংরক্ষিত।</p>
+    <div class="admin-trigger-wrap">
+      <button type="button" class="admin-trigger-btn" onclick="openAdminModal()">🔐 অ্যাডমিন ড্যাশবোর্ড</button>
+    </div>
+  </footer>
+
+  <a id="floatingWaLink" class="floating-wa" href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20অর্ডার%20করতে%20চাই।" target="_blank" rel="noopener">
+    💬 WhatsApp
+  </a>
+
+  <!-- অ্যাডমিন লগইন ও ড্যাশবোর্ড মডাল -->
+  <div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="adminModalTitle">অ্যাডমিন ড্যাশবোর্ড</h3>
+        <button type="button" class="close-btn" onclick="closeAdminModal()" aria-label="বন্ধ করুন">✕</button>
+      </div>
+
+      <div id="adminAlert" class="alert-msg"></div>
+
+      <!-- লগইন ভিউ -->
+      <div id="loginView">
+        <p style="margin-bottom: 12px; color: var(--muted); font-size: 0.92rem;">
+          ছবি ও প্রোডাক্টের তথ্য পরিবর্তন করতে অ্যাডমিন পাসওয়ার্ড দিন (ডিফল্ট: <strong>Astha@2026</strong>)।
+        </p>
+        <form onsubmit="handleAdminLogin(event)">
+          <div class="form-group">
+            <label for="adminPassInput">অ্যাডমিন পাসওয়ার্ড</label>
+            <input type="password" id="adminPassInput" required autocomplete="off" placeholder="পাসওয়ার্ড লিখুন" />
+          </div>
+          <button type="submit" class="btn btn-primary">লগইন করুন</button>
+        </form>
+      </div>
+
+      <!-- ড্যাশবোর্ড ভিউ -->
+      <div id="dashboardView" style="display: none;">
+        <div class="form-group">
+          <label for="editWhatsappInput">শপের WhatsApp নম্বর (880 সহ, স্পেস ছাড়া)</label>
+          <input type="text" id="editWhatsappInput" placeholder="8801700000000" />
+        </div>
+
+        <div id="productEditorsContainer"></div>
+
+        <div class="toolbar-row">
+          <button type="button" class="btn btn-primary" onclick="saveDashboardChanges()">সব পরিবর্তন সেভ করুন</button>
+          <button type="button" class="btn btn-secondary" onclick="resetDefaultData()">ডিফল্টে ফিরিয়ে আনুন</button>
+          <button type="button" class="btn btn-danger" onclick="logoutAdmin()">লগআউট</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY_DATA = "astha_collection_store_v1";
+    const STORAGE_KEY_LOCK = "astha_admin_lock_v1";
+    const ADMIN_PASSCODE = "Astha@2026";
+    const MAX_ATTEMPTS = 5;
+    const LOCK_DURATION_MS = 30 * 1000;
+
+    const DEFAULT_STORE = {
+      whatsappNumber: "8801700000000",
+      products: [
+        {
+          id: "p1",
+          tag: "বেস্টসেলার",
+          emoji: "👕",
+          imageUrl: "",
+          title: "প্রিমিয়াম কটন পাঞ্জাবি",
+          desc: "নরম সুতি কাপড়, আরামদায়ক ফিটিং। সাইজ: M, L, XL।",
+          priceText: "৳১,২৫০",
+          oldPriceText: "৳১,৫০০",
+          orderPrice: "১,২৫০ টাকা"
+        },
+        {
+          id: "p2",
+          tag: "নতুন",
+          emoji: "👗",
+          imageUrl: "",
+          title: "বুটিক থ্রি-পিস কালেকশন",
+          desc: "আকর্ষণীয় প্রিন্ট ও ম্যাচিং ওড়নাসহ আনস্টিচড কটন থ্রি-পিস।",
+          priceText: "৳১,৬৫০",
+          oldPriceText: "৳১,৯০০",
+          orderPrice: "১,৬৫০ টাকা"
+        },
+        {
+          id: "p3",
+          tag: "অফার",
+          emoji: "👜",
+          imageUrl: "",
+          title: "লেদার ফিনিশ লেডিস ব্যাগ",
+          desc: "দৈনন্দিন ব্যবহার ও অফিসের জন্য মজবুত এবং স্টাইলিশ ব্যাগ।",
+          priceText: "৳৮৯০",
+          oldPriceText: "৳১,১০০",
+          orderPrice: "৮৯০ টাকা"
+        },
+        {
+          id: "p4",
+          tag: "",
+          emoji: "⌚",
+          imageUrl: "",
+          title: "ক্লাসিক রিস্ট ওয়াচ",
+          desc: "ওয়াটার রেজিস্ট্যান্ট ও আকর্ষণীয় গিফট বক্সসহ প্রিমিয়াম ঘড়ি।",
+          priceText: "৳৭৫০",
+          oldPriceText: "৳৯৫০",
+          orderPrice: "৭৫০ টাকা"
+        }
+      ]
+    };
+
+    let isAdminLoggedIn = false;
+
+    function escapeHTML(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function isSafeImageUrl(url) {
+      if (!url) return false;
+      const trimmed = url.trim();
+      return (
+        trimmed.startsWith("https://") ||
+        trimmed.startsWith("http://") ||
+        trimmed.startsWith("data:image/")
+      );
+    }
+
+    function sanitizePhone(phone) {
+      const digits = String(phone || "").replace(/\D/g, "");
+      return digits.length >= 10 ? digits : DEFAULT_STORE.whatsappNumber;
+    }
+
+    function loadStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_DATA);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STORE));
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed.products) || !parsed.products.length) {
+          return JSON.parse(JSON.stringify(DEFAULT_STORE));
+        }
+        parsed.whatsappNumber = sanitizePhone(parsed.whatsappNumber);
+        return parsed;
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STORE));
+      }
+    }
+
+    function saveStore(data) {
+      localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(data));
+    }
+
+    let currentStore = loadStore();
+
+    function renderStorefront() {
+      const wa = currentStore.whatsappNumber;
+      const headerCall = document.getElementById("headerCallLink");
+      const heroWa = document.getElementById("heroWaLink");
+      const floatingWa = document.getElementById("floatingWaLink");
+
+      if (headerCall) headerCall.href = `tel:+${wa}`;
+      if (heroWa) {
+        heroWa.href = `https://wa.me/${wa}?text=${encodeURIComponent("আসসালামু আলাইকুম, আমি আপনাদের প্রোডাক্ট সম্পর্কে জানতে চাই।")}`;
+      }
+      if (floatingWa) {
+        floatingWa.href = `https://wa.me/${wa}?text=${encodeURIComponent("আসসালামু আলাইকুম, অর্ডার করতে চাই।")}`;
+      }
+
+      const grid = document.getElementById("productsGrid");
+      if (!grid) return;
+
+      grid.innerHTML = currentStore.products
+        .map((item, idx) => {
+          const safeTag = item.tag ? `<span class="product-tag">${escapeHTML(item.tag)}</span>` : "";
+          const mediaHtml = isSafeImageUrl(item.imageUrl)
+            ? `<img src="${escapeHTML(item.imageUrl)}" alt="${escapeHTML(item.title)}" />`
+            : `<span>${escapeHTML(item.emoji || "🛍️")}</span>`;
+          const oldPriceHtml = item.oldPriceText
+            ? `<span class="old-price">${escapeHTML(item.oldPriceText)}</span>`
+            : "";
+
+          return `
+            <div class="product-card">
+              <div class="product-img">
+                ${safeTag}
+                ${mediaHtml}
+              </div>
+              <div class="product-body">
+                <h3>${escapeHTML(item.title)}</h3>
+                <p class="product-desc">${escapeHTML(item.desc)}</p>
+                <div class="price-row">
+                  <div><span class="price">${escapeHTML(item.priceText)}</span>${oldPriceHtml}</div>
+                </div>
+                <button type="button" class="btn-order" data-idx="${idx}">
+                  WhatsApp-এ অর্ডার করুন
+                </button>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      grid.querySelectorAll(".btn-order").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-idx"));
+          const prod = currentStore.products[idx];
+          if (!prod) return;
+          const msg = `আসসালামু আলাইকুম, আমি "${prod.title}" (${prod.priceText}) অর্ডার করতে চাই। বিস্তারিত জানাবেন কি?`;
+          const url = `https://wa.me/${currentStore.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+          window.open(url, "_blank", "noopener");
+        });
+      });
+    }
+
+    function showAlert(msg, type) {
+      const box = document.getElementById("adminAlert");
+      if (!box) return;
+      box.textContent = msg;
+      box.className = `alert-msg alert-${type}`;
+    }
+
+    function clearAlert() {
+      const box = document.getElementById("adminAlert");
+      if (!box) return;
+      box.textContent = "";
+      box.className = "alert-msg";
+    }
+
+    function getLockState() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY_LOCK) || '{"fails":0,"lockedUntil":0}');
+      } catch (e) {
+        return { fails: 0, lockedUntil: 0 };
+      }
+    }
+
+    function saveLockState(state) {
+      localStorage.setItem(STORAGE_KEY_LOCK, JSON.stringify(state));
+    }
+
+    function openAdminModal() {
+      clearAlert();
+      document.getElementById("adminModal").classList.add("open");
+      syncAdminView();
+    }
+
+    function closeAdminModal() {
+      document.getElementById("adminModal").classList.remove("open");
+    }
+
+    function syncAdminView() {
+      const loginView = document.getElementById("loginView");
+      const dashView = document.getElementById("dashboardView");
+
+      if (isAdminLoggedIn) {
+        loginView.style.display = "none";
+        dashView.style.display = "block";
+        renderDashboardEditors();
+      } else {
+        loginView.style.display = "block";
+        dashView.style.display = "none";
+      }
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      clearAlert();
+      const lock = getLockState();
+      const now = Date.now();
+
+      if (lock.lockedUntil && now < lock.lockedUntil) {
+        const secs = Math.ceil((lock.lockedUntil - now) / 1000);
+        showAlert(`অনেকবার ভুল পাসওয়ার্ড দেওয়া হয়েছে। ${secs} সেকেন্ড পর আবার চেষ্টা করুন।`, "error");
+        return;
+      }
+
+      const inputEl = document.getElementById("adminPassInput");
+      const entered = (inputEl.value || "").trim();
+
+      if (entered === ADMIN_PASSCODE) {
+        saveLockState({ fails: 0, lockedUntil: 0 });
+        inputEl.value = "";
+        isAdminLoggedIn = true;
+        showAlert("সফলভাবে অ্যাডমিন প্যানেলে লগইন হয়েছে।", "success");
+        syncAdminView();
+      } else {
+        const fails = (lock.fails || 0) + 1;
+        if (fails >= MAX_ATTEMPTS) {
+          saveLockState({ fails: 0, lockedUntil: now + LOCK_DURATION_MS });
+          showAlert("৫ বার ভুল পাসওয়ার্ড দিয়েছেন। ৩০ সেকেন্ড লক করা হলো।", "error");
+        } else {
+          saveLockState({ fails, lockedUntil: 0 });
+          showAlert(`ভুল পাসওয়ার্ড! বাকি চেষ্টা: ${MAX_ATTEMPTS - fails} বার।`, "error");
+        }
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      clearAlert();
+      syncAdminView();
+    }
+
+    function renderDashboardEditors() {
+      document.getElementById("editWhatsappInput").value = currentStore.whatsappNumber;
+      const container = document.getElementById("productEditorsContainer");
+
+      container.innerHTML = currentStore.products
+        .map((p, i) => {
+          const thumbContent = isSafeImageUrl(p.imageUrl)
+            ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" />`
+            : `<span>${escapeHTML(p.emoji || "🛍️")}</span>`;
+
+          return `
+            <div class="admin-edit-card" data-index="${i}">
+              <div class="admin-edit-top">
+                <div class="admin-thumb" id="thumbPreview_${i}">${thumbContent}</div>
+                <div>
+                  <strong>প্রোডাক্ট #${i + 1}</strong>
+                  <div style="font-size: 0.85rem; color: var(--muted);">ছবির লিংক দিন অথবা ফাইল থেকে ছবি আপলোড করুন</div>
+                </div>
+              </div>
+
+              <div class="edit-grid">
+                <div class="form-group">
+                  <label>প্রোডাক্টের নাম</label>
+                  <input type="text" class="ed-title" value="${escapeHTML(p.title)}" />
+                </div>
+                <div class="form-group">
+                  <label>মূল্য (যেমন: ৳১,২৫০)</label>
+                  <input type="text" class="ed-price" value="${escapeHTML(p.priceText)}" />
+                </div>
+                <div class="form-group">
+                  <label>ছবির লিংক (https://...)</label>
+                  <input type="text" class="ed-img-url" value="${escapeHTML(p.imageUrl)}" placeholder="https://example.com/photo.jpg" />
+                </div>
+                <div class="form-group">
+                  <label>ফাইল থেকে ছবি নির্বাচন করুন</label>
+                  <input type="file" accept="image/*" class="ed-img-file" data-index="${i}" />
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 0;">
+                <label>সংক্ষিপ্ত বিবরণ</label>
+                <input type="text" class="ed-desc" value="${escapeHTML(p.desc)}" />
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      container.querySelectorAll(".ed-img-file").forEach((fileInput) => {
+        fileInput.addEventListener("change", (ev) => {
+          const idx = Number(fileInput.getAttribute("data-index"));
+          const file = ev.target.files && ev.target.files[0];
+          if (!file) return;
+
+          if (!file.type.startsWith("image/")) {
+            showAlert("শুধুমাত্র ছবি ফাইল নির্বাচন করুন।", "error");
+            return;
+          }
+          if (file.size > 1.5 * 1024 * 1024) {
+            showAlert("ছবির সাইজ ১.৫ MB-এর কম রাখুন যাতে ব্রাউজারে সহজে সেভ হয়।", "error");
+            return;
+          }
+
+          const reader = new FileReader();
+          reader.onload = () => {
+            const card = container.querySelector(`.admin-edit-card[data-index="${idx}"]`);
+            if (!card) return;
+            const urlInput = card.querySelector(".ed-img-url");
+            urlInput.value = reader.result;
+            const thumb = document.getElementById(`thumbPreview_${idx}`);
+            if (thumb) thumb.innerHTML = `<img src="${reader.result}" alt="Preview" />`;
+            clearAlert();
+          };
+          reader.readAsDataURL(file);
+        });
+      });
+    }
+
+    function saveDashboardChanges() {
+      const waInput = document.getElementById("editWhatsappInput").value;
+      currentStore.whatsappNumber = sanitizePhone(waInput);
+
+      const cards = document.querySelectorAll("#productEditorsContainer .admin-edit-card");
+      cards.forEach((card, idx) => {
+        if (!currentStore.products[idx]) return;
+        const titleVal = card.querySelector(".ed-title").value.trim();
+        const priceVal = card.querySelector(".ed-price").value.trim();
+        const imgVal = card.querySelector(".ed-img-url").value.trim();
+        const descVal = card.querySelector(".ed-desc").value.trim();
+
+        if (titleVal) currentStore.products[idx].title = titleVal;
+        if (priceVal) currentStore.products[idx].priceText = priceVal;
+        if (descVal) currentStore.products[idx].desc = descVal;
+
+        if (!imgVal) {
+          currentStore.products[idx].imageUrl = "";
+        } else if (isSafeImageUrl(imgVal)) {
+          currentStore.products[idx].imageUrl = imgVal;
+        } else {
+          showAlert(`প্রোডাক্ট #${idx + 1}-এর ছবির লিংক সঠিক নয় (https:// বা আপলোড করা ছবি ব্যবহার করুন)।`, "error");
+        }
+      });
+
+      saveStore(currentStore);
+      renderStorefront();
+      showAlert("পরিবর্তনগুলো সেভ হয়েছে এবং ওয়েবসাইটে আপডেট করা হয়েছে!", "success");
+    }
+
+    function resetDefaultData() {
+      currentStore = JSON.parse(JSON.stringify(DEFAULT_STORE));
+      saveStore(currentStore);
+      renderStorefront();
+      renderDashboardEditors();
+      showAlert("ডিফল্ট প্রোডাক্ট ও ছবি ফিরিয়ে আনা হয়েছে।", "success");
+    }
+
+    renderStorefront();
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>আস্থা কালেকশন — আধুনিক ফ্যাশন ও লাইফস্টাইল শপ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #f59e0b;
+      --whatsapp: #25d366;
+      --danger: #dc2626;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      font-weight: 500;
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
+      color: #fff;
+      padding: 54px 0 62px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fef3c7;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      max-width: 580px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, opacity 0.2s;
+      font-family: inherit;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #1e293b;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+
+    section {
+      padding: 50px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-title h2 {
+      font-size: 1.65rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      padding: 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .feature-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-img {
+      height: 200px;
+      background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .product-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-body h3 {
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .product-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .price-row {
+      margin-bottom: 14px;
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .old-price {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-left: 6px;
+      font-weight: 400;
+    }
+
+    .btn-order {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 11px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .reviews-section {
+      background: #f1f5f9;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .stars {
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .review-card p {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .reviewer {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .contact-item span {
+      font-size: 1.4rem;
+    }
+
+    .contact-item h4 {
+      font-size: 1rem;
+      margin-bottom: 2px;
+    }
+
+    .contact-item p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 26px 18px 84px;
+      font-size: 0.9rem;
+    }
+
+    .admin-trigger-wrap {
+      margin-top: 12px;
+    }
+
+    .admin-trigger-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 18px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+      z-index: 200;
+    }
+
+    /* মডাল ও ড্যাশবোর্ড স্টাইল */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      z-index: 500;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      color: var(--text);
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .close-btn {
+      background: #f1f5f9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .admin-edit-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      background: #f8fafc;
+    }
+
+    .admin-edit-top {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .admin-thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      background: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+
+    .admin-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .edit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .alert-msg {
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .alert-error {
+      background: #fee2e2;
+      color: #991b1b;
+      display: block;
+    }
+
+    .alert-success {
+      background: #dcfce7;
+      color: #166534;
+      display: block;
+    }
+
+    .toolbar-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .hero h1 { font-size: 2.6rem; }
+      .hero-buttons {
+        flex-direction: row;
+        max-width: none;
+        justify-content: center;
+      }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .edit-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+      .features-grid { grid-template-columns: repeat(3, 1fr); }
+      .products-grid { grid-template-columns: repeat(4, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+      .contact-box { grid-template-columns: repeat(3, 1fr); }
+      footer { padding-bottom: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="logo">আস্থা<span> কালেকশন</span></a>
+      <nav class="nav-links">
+        <a href="#products">প্রোডাক্ট</a>
+        <a href="#features">কেন আমরা</a>
+        <a href="#reviews">রিভিউ</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+      <a id="headerCallLink" href="tel:+8801700000000" class="nav-cta">কল করুন</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="badge">✨ নতুন কালেকশন চলছে — সারা দেশে হোম ডেলিভারি</div>
+      <h1>সেরা মানের পোশাক ও লাইফস্টাইল পণ্য এখন হাতের নাগালে</h1>
+      <p>
+        মিরপুরের বিশ্বস্ত স্থানীয় শপ। অরিজিনাল ফেব্রিক, সাশ্রয়ী দাম এবং ঝামেলাহীন ক্যাশ অন ডেলিভারি সুবিধা।
+      </p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-accent">প্রোডাক্ট দেখুন</a>
+        <a id="heroWaLink" href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20আমি%20আপনাদের%20প্রোডাক্ট%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp-এ মেসেজ দিন</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>কেন আস্থা কালেকশন থেকে কিনবেন?</h2>
+        <p>ক্রেতাদের সন্তুষ্টিই আমাদের প্রধান লক্ষ্য</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🧵</div>
+          <h3>১০০% কোয়ালিটি গ্যারান্টি</h3>
+          <p>প্রতিটি পোশাক যাচাই করে সংগ্রহ করা হয়, রঙ ও কাপড়ের মান নিয়ে নিশ্চিন্ত থাকুন।</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>দ্রুত হোম ডেলিভারি</h3>
+          <p>ঢাকার ভেতরে ২৪ ঘণ্টার মধ্যে এবং ঢাকার বাইরে ২–৩ দিনের মধ্যে ডেলিভারি।</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💵</div>
+          <h3>ক্যাশ অন ডেলিভারি</h3>
+          <p>পণ্য হাতে পেয়ে দেখে তারপর টাকা পরিশোধ করার সম্পূর্ণ সুবিধা।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>আমাদের জনপ্রিয় প্রোডাক্ট</h2>
+        <p>পছন্দের প্রোডাক্টে ক্লিক করে সরাসরি WhatsApp-এ অর্ডার করুন</p>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>ক্রেতাদের মতামত</h2>
+        <p>যারা নিয়মিত আমাদের কাছ থেকে কেনাকাটা করেন</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"পাঞ্জাবির কাপড়টা ছবির মতোই সুন্দর ছিল। অর্ডার করার পরের দিনই হাতে পেয়েছি।"</p>
+          <div class="reviewer">— রাকিবুল ইসলাম, মিরপুর-১০</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"দাম তুলনামূলক অনেক কম, কিন্তু কোয়ালিটি দারুণ। দোকানে গিয়েও নিয়েছি, অনলাইনেও নিয়েছি।"</p>
+          <div class="reviewer">— ফারজানা আক্তার, উত্তরা</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"কাস্টমার সার্ভিস খুব ভালো। সাইজ বদলে নিতে চেয়েছিলাম, খুব সহজেই করে দিয়েছে।"</p>
+          <div class="reviewer">— তানভীর আহমেদ, ধানমন্ডি</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>দোকানের ঠিকানা ও যোগাযোগ</h2>
+        <p>সরাসরি শোরুমে আসতে পারেন অথবা ফোনে অর্ডার করুন</p>
+      </div>
+      <div class="contact-box">
+        <div class="contact-item">
+          <span>📍</span>
+          <div>
+            <h4>ঠিকানা</h4>
+            <p id="shopAddressText">দোকান নং ১২, দ্বিতীয় তলা, শপিং কমপ্লেক্স, মিরপুর-১০, ঢাকা।</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>📞</span>
+          <div>
+            <h4>ফোন ও WhatsApp</h4>
+            <p id="shopPhoneText">০১৭০০-০০০০০০ (সকাল ১০টা – রাত ৯টা)</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>🕒</span>
+          <div>
+            <h4>খোলা থাকার সময়</h4>
+            <p>শনি থেকে বৃহস্পতি (শুক্রবার সাপ্তাহিক বন্ধ)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© ২০২৬ আস্থা কালেকশন। সর্বস্বত্ব সংরক্ষিত।</p>
+    <div class="admin-trigger-wrap">
+      <button type="button" class="admin-trigger-btn" onclick="openAdminModal()">🔐 অ্যাডমিন ড্যাশবোর্ড</button>
+    </div>
+  </footer>
+
+  <a id="floatingWaLink" class="floating-wa" href="https://wa.me/8801700000000?text=আসসালামু%20আলাইকুম,%20অর্ডার%20করতে%20চাই।" target="_blank" rel="noopener">
+    💬 WhatsApp
+  </a>
+
+  <!-- অ্যাডমিন লগইন ও ড্যাশবোর্ড মডাল -->
+  <div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="adminModalTitle">অ্যাডমিন ড্যাশবোর্ড</h3>
+        <button type="button" class="close-btn" onclick="closeAdminModal()" aria-label="বন্ধ করুন">✕</button>
+      </div>
+
+      <div id="adminAlert" class="alert-msg"></div>
+
+      <!-- লগইন ভিউ -->
+      <div id="loginView">
+        <p style="margin-bottom: 12px; color: var(--muted); font-size: 0.92rem;">
+          ছবি ও প্রোডাক্টের তথ্য পরিবর্তন করতে অ্যাডমিন পাসওয়ার্ড দিন (ডিফল্ট: <strong>Astha@2026</strong>)।
+        </p>
+        <form onsubmit="handleAdminLogin(event)">
+          <div class="form-group">
+            <label for="adminPassInput">অ্যাডমিন পাসওয়ার্ড</label>
+            <input type="password" id="adminPassInput" required autocomplete="off" placeholder="পাসওয়ার্ড লিখুন" />
+          </div>
+          <button type="submit" class="btn btn-primary">লগইন করুন</button>
+        </form>
+      </div>
+
+      <!-- ড্যাশবোর্ড ভিউ -->
+      <div id="dashboardView" style="display: none;">
+        <div class="form-group">
+          <label for="editWhatsappInput">শপের WhatsApp নম্বর (880 সহ, স্পেস ছাড়া)</label>
+          <input type="text" id="editWhatsappInput" placeholder="8801700000000" />
+        </div>
+
+        <div id="productEditorsContainer"></div>
+
+        <div class="toolbar-row">
+          <button type="button" class="btn btn-primary" onclick="saveDashboardChanges()">সব পরিবর্তন সেভ করুন</button>
+          <button type="button" class="btn btn-secondary" onclick="resetDefaultData()">ডিফল্টে ফিরিয়ে আনুন</button>
+          <button type="button" class="btn btn-danger" onclick="logoutAdmin()">লগআউট</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY_DATA = "astha_collection_store_v1";
+    const STORAGE_KEY_LOCK = "astha_admin_lock_v1";
+    const ADMIN_PASSCODE = "Astha@2026";
+    const MAX_ATTEMPTS = 5;
+    const LOCK_DURATION_MS = 30 * 1000;
+
+    const DEFAULT_STORE = {
+      whatsappNumber: "8801700000000",
+      products: [
+        {
+          id: "p1",
+          tag: "বেস্টসেলার",
+          emoji: "👕",
+          imageUrl: "",
+          title: "প্রিমিয়াম কটন পাঞ্জাবি",
+          desc: "নরম সুতি কাপড়, আরামদায়ক ফিটিং। সাইজ: M, L, XL।",
+          priceText: "৳১,২৫০",
+          oldPriceText: "৳১,৫০০",
+          orderPrice: "১,২৫০ টাকা"
+        },
+        {
+          id: "p2",
+          tag: "নতুন",
+          emoji: "👗",
+          imageUrl: "",
+          title: "বুটিক থ্রি-পিস কালেকশন",
+          desc: "আকর্ষণীয় প্রিন্ট ও ম্যাচিং ওড়নাসহ আনস্টিচড কটন থ্রি-পিস।",
+          priceText: "৳১,৬৫০",
+          oldPriceText: "৳১,৯০০",
+          orderPrice: "১,৬৫০ টাকা"
+        },
+        {
+          id: "p3",
+          tag: "অফার",
+          emoji: "👜",
+          imageUrl: "",
+          title: "লেদার ফিনিশ লেডিস ব্যাগ",
+          desc: "দৈনন্দিন ব্যবহার ও অফিসের জন্য মজবুত এবং স্টাইলিশ ব্যাগ।",
+          priceText: "৳৮৯০",
+          oldPriceText: "৳১,১০০",
+          orderPrice: "৮৯০ টাকা"
+        },
+        {
+          id: "p4",
+          tag: "",
+          emoji: "⌚",
+          imageUrl: "",
+          title: "ক্লাসিক রিস্ট ওয়াচ",
+          desc: "ওয়াটার রেজিস্ট্যান্ট ও আকর্ষণীয় গিফট বক্সসহ প্রিমিয়াম ঘড়ি।",
+          priceText: "৳৭৫০",
+          oldPriceText: "৳৯৫০",
+          orderPrice: "৭৫০ টাকা"
+        }
+      ]
+    };
+
+    let isAdminLoggedIn = false;
+
+    function escapeHTML(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function isSafeImageUrl(url) {
+      if (!url) return false;
+      const trimmed = url.trim();
+      return (
+        trimmed.startsWith("https://") ||
+        trimmed.startsWith("http://") ||
+        trimmed.startsWith("data:image/")
+      );
+    }
+
+    function sanitizePhone(phone) {
+      const digits = String(phone || "").replace(/\D/g, "");
+      return digits.length >= 10 ? digits : DEFAULT_STORE.whatsappNumber;
+    }
+
+    function loadStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_DATA);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STORE));
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed.products) || !parsed.products.length) {
+          return JSON.parse(JSON.stringify(DEFAULT_STORE));
+        }
+        parsed.whatsappNumber = sanitizePhone(parsed.whatsappNumber);
+        return parsed;
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STORE));
+      }
+    }
+
+    function saveStore(data) {
+      localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(data));
+    }
+
+    let currentStore = loadStore();
+
+    function renderStorefront() {
+      const wa = currentStore.whatsappNumber;
+      const headerCall = document.getElementById("headerCallLink");
+      const heroWa = document.getElementById("heroWaLink");
+      const floatingWa = document.getElementById("floatingWaLink");
+
+      if (headerCall) headerCall.href = `tel:+${wa}`;
+      if (heroWa) {
+        heroWa.href = `https://wa.me/${wa}?text=${encodeURIComponent("আসসালামু আলাইকুম, আমি আপনাদের প্রোডাক্ট সম্পর্কে জানতে চাই।")}`;
+      }
+      if (floatingWa) {
+        floatingWa.href = `https://wa.me/${wa}?text=${encodeURIComponent("আসসালামু আলাইকুম, অর্ডার করতে চাই।")}`;
+      }
+
+      const grid = document.getElementById("productsGrid");
+      if (!grid) return;
+
+      grid.innerHTML = currentStore.products
+        .map((item, idx) => {
+          const safeTag = item.tag ? `<span class="product-tag">${escapeHTML(item.tag)}</span>` : "";
+          const mediaHtml = isSafeImageUrl(item.imageUrl)
+            ? `<img src="${escapeHTML(item.imageUrl)}" alt="${escapeHTML(item.title)}" />`
+            : `<span>${escapeHTML(item.emoji || "🛍️")}</span>`;
+          const oldPriceHtml = item.oldPriceText
+            ? `<span class="old-price">${escapeHTML(item.oldPriceText)}</span>`
+            : "";
+
+          return `
+            <div class="product-card">
+              <div class="product-img">
+                ${safeTag}
+                ${mediaHtml}
+              </div>
+              <div class="product-body">
+                <h3>${escapeHTML(item.title)}</h3>
+                <p class="product-desc">${escapeHTML(item.desc)}</p>
+                <div class="price-row">
+                  <div><span class="price">${escapeHTML(item.priceText)}</span>${oldPriceHtml}</div>
+                </div>
+                <button type="button" class="btn-order" data-idx="${idx}">
+                  WhatsApp-এ অর্ডার করুন
+                </button>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      grid.querySelectorAll(".btn-order").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-idx"));
+          const prod = currentStore.products[idx];
+          if (!prod) return;
+          const msg = `আসসালামু আলাইকুম, আমি "${prod.title}" (${prod.priceText}) অর্ডার করতে চাই। বিস্তারিত জানাবেন কি?`;
+          const url = `https://wa.me/${currentStore.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+          window.open(url, "_blank", "noopener");
+        });
+      });
+    }
+
+    function showAlert(msg, type) {
+      const box = document.getElementById("adminAlert");
+      if (!box) return;
+      box.textContent = msg;
+      box.className = `alert-msg alert-${type}`;
+    }
+
+    function clearAlert() {
+      const box = document.getElementById("adminAlert");
+      if (!box) return;
+      box.textContent = "";
+      box.className = "alert-msg";
+    }
+
+    function getLockState() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY_LOCK) || '{"fails":0,"lockedUntil":0}');
+      } catch (e) {
+        return { fails: 0, lockedUntil: 0 };
+      }
+    }
+
+    function saveLockState(state) {
+      localStorage.setItem(STORAGE_KEY_LOCK, JSON.stringify(state));
+    }
+
+    function openAdminModal() {
+      clearAlert();
+      document.getElementById("adminModal").classList.add("open");
+      syncAdminView();
+    }
+
+    function closeAdminModal() {
+      document.getElementById("adminModal").classList.remove("open");
+    }
+
+    function syncAdminView() {
+      const loginView = document.getElementById("loginView");
+      const dashView = document.getElementById("dashboardView");
+
+      if (isAdminLoggedIn) {
+        loginView.style.display = "none";
+        dashView.style.display = "block";
+        renderDashboardEditors();
+      } else {
+        loginView.style.display = "block";
+        dashView.style.display = "none";
+      }
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      clearAlert();
+      const lock = getLockState();
+      const now = Date.now();
+
+      if (lock.lockedUntil && now < lock.lockedUntil) {
+        const secs = Math.ceil((lock.lockedUntil - now) / 1000);
+        showAlert(`অনেকবার ভুল পাসওয়ার্ড দেওয়া হয়েছে। ${secs} সেকেন্ড পর আবার চেষ্টা করুন।`, "error");
+        return;
+      }
+
+      const inputEl = document.getElementById("adminPassInput");
+      const entered = (inputEl.value || "").trim();
+
+      if (entered === ADMIN_PASSCODE) {
+        saveLockState({ fails: 0, lockedUntil: 0 });
+        inputEl.value = "";
+        isAdminLoggedIn = true;
+        showAlert("সফলভাবে অ্যাডমিন প্যানেলে লগইন হয়েছে।", "success");
+        syncAdminView();
+      } else {
+        const fails = (lock.fails || 0) + 1;
+        if (fails >= MAX_ATTEMPTS) {
+          saveLockState({ fails: 0, lockedUntil: now + LOCK_DURATION_MS });
+          showAlert("৫ বার ভুল পাসওয়ার্ড দিয়েছেন। ৩০ সেকেন্ড লক করা হলো।", "error");
+        } else {
+          saveLockState({ fails, lockedUntil: 0 });
+          showAlert(`ভুল পাসওয়ার্ড! বাকি চেষ্টা: ${MAX_ATTEMPTS - fails} বার।`, "error");
+        }
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      clearAlert();
+      syncAdminView();
+    }
+
+    function renderDashboardEditors() {
+      document.getElementById("editWhatsappInput").value = currentStore.whatsappNumber;
+      const container = document.getElementById("productEditorsContainer");
+
+      container.innerHTML = currentStore.products
+        .map((p, i) => {
+          const thumbContent = isSafeImageUrl(p.imageUrl)
+            ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" />`
+            : `<span>${escapeHTML(p.emoji || "🛍️")}</span>`;
+
+          return `
+            <div class="admin-edit-card" data-index="${i}">
+              <div class="admin-edit-top">
+                <div class="admin-thumb" id="thumbPreview_${i}">${thumbContent}</div>
+                <div>
+                  <strong>প্রোডাক্ট #${i + 1}</strong>
+                  <div style="font-size: 0.85rem; color: var(--muted);">ছবির লিংক দিন অথবা ফাইল থেকে ছবি আপলোড করুন</div>
+                </div>
+              </div>
+
+              <div class="edit-grid">
+                <div class="form-group">
+                  <label>প্রোডাক্টের নাম</label>
+                  <input type="text" class="ed-title" value="${escapeHTML(p.title)}" />
+                </div>
+                <div class="form-group">
+                  <label>মূল্য (যেমন: ৳১,২৫০)</label>
+                  <input type="text" class="ed-price" value="${escapeHTML(p.priceText)}" />
+                </div>
+                <div class="form-group">
+                  <label>ছবির লিংক (https://...)</label>
+                  <input type="text" class="ed-img-url" value="${escapeHTML(p.imageUrl)}" placeholder="https://example.com/photo.jpg" />
+                </div>
+                <div class="form-group">
+                  <label>ফাইল থেকে ছবি নির্বাচন করুন</label>
+                  <input type="file" accept="image/*" class="ed-img-file" data-index="${i}" />
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 0;">
+                <label>সংক্ষিপ্ত বিবরণ</label>
+                <input type="text" class="ed-desc" value="${escapeHTML(p.desc)}" />
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      container.querySelectorAll(".ed-img-file").forEach((fileInput) => {
+        fileInput.addEventListener("change", (ev) => {
+          const idx = Number(fileInput.getAttribute("data-index"));
+          const file = ev.target.files && ev.target.files[0];
+          if (!file) return;
+
+          if (!file.type.startsWith("image/")) {
+            showAlert("শুধুমাত্র ছবি ফাইল নির্বাচন করুন।", "error");
+            return;
+          }
+          if (file.size > 1.5 * 1024 * 1024) {
+            showAlert("ছবির সাইজ ১.৫ MB-এর কম রাখুন যাতে ব্রাউজারে সহজে সেভ হয়।", "error");
+            return;
+          }
+
+          const reader = new FileReader();
+          reader.onload = () => {
+            const card = container.querySelector(`.admin-edit-card[data-index="${idx}"]`);
+            if (!card) return;
+            const urlInput = card.querySelector(".ed-img-url");
+            urlInput.value = reader.result;
+            const thumb = document.getElementById(`thumbPreview_${idx}`);
+            if (thumb) thumb.innerHTML = `<img src="${reader.result}" alt="Preview" />`;
+            clearAlert();
+          };
+          reader.readAsDataURL(file);
+        });
+      });
+    }
+
+    function saveDashboardChanges() {
+      const waInput = document.getElementById("editWhatsappInput").value;
+      currentStore.whatsappNumber = sanitizePhone(waInput);
+
+      const cards = document.querySelectorAll("#productEditorsContainer .admin-edit-card");
+      cards.forEach((card, idx) => {
+        if (!currentStore.products[idx]) return;
+        const titleVal = card.querySelector(".ed-title").value.trim();
+        const priceVal = card.querySelector(".ed-price").value.trim();
+        const imgVal = card.querySelector(".ed-img-url").value.trim();
+        const descVal = card.querySelector(".ed-desc").value.trim();
+
+        if (titleVal) currentStore.products[idx].title = titleVal;
+        if (priceVal) currentStore.products[idx].priceText = priceVal;
+        if (descVal) currentStore.products[idx].desc = descVal;
+
+        if (!imgVal) {
+          currentStore.products[idx].imageUrl = "";
+        } else if (isSafeImageUrl(imgVal)) {
+          currentStore.products[idx].imageUrl = imgVal;
+        } else {
+          showAlert(`প্রোডাক্ট #${idx + 1}-এর ছবির লিংক সঠিক নয় (https:// বা আপলোড করা ছবি ব্যবহার করুন)।`, "error");
+        }
+      });
+
+      saveStore(currentStore);
+      renderStorefront();
+      showAlert("পরিবর্তনগুলো সেভ হয়েছে এবং ওয়েবসাইটে আপডেট করা হয়েছে!", "success");
+    }
+
+    function resetDefaultData() {
+      currentStore = JSON.parse(JSON.stringify(DEFAULT_STORE));
+      saveStore(currentStore);
+      renderStorefront();
+      renderDashboardEditors();
+      showAlert("ডিফল্ট প্রোডাক্ট ও ছবি ফিরিয়ে আনা হয়েছে।", "success");
+    }
+
+    renderStorefront();
+  </script>
+</body>
+</html>
